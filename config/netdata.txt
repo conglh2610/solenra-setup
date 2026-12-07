@@ -1,0 +1,4 @@
+# /etc/netdata/netdata.conf
+# sudo systemctl restart netdata
+[web]
+    bind to = 127.0.0.1

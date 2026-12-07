@@ -1,0 +1,9 @@
+# ~/.local/share/applications/ubuntu-handbook.desktop
+# gtk-launch ubuntu-handbook; pin to Dash
+[Desktop Entry]
+Name=Ubuntu Handbook
+Exec=xdg-open http://localhost:8080
+Icon=accessories-text-editor
+Terminal=false
+Type=Application
+Categories=Utility;Development;

@@ -1,0 +1,3 @@
+# Official installation instructions
+# Use official repo if Ubuntu packages unavailable.
+https://docs.docker.com/engine/install/ubuntu/

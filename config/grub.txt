@@ -1,0 +1,5 @@
+# /etc/default/grub
+# Verify Ubuntu first entry; sudo update-grub; test locally.
+GRUB_DEFAULT=0
+GRUB_TIMEOUT_STYLE=menu
+GRUB_TIMEOUT=20

@@ -1,0 +1,3 @@
+# Wheel selector
+# Select compatible CUDA wheel.
+https://pytorch.org/get-started/locally/

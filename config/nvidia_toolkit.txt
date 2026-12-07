@@ -1,0 +1,3 @@
+# Official repository instructions
+# Select compatible driver/toolkit; verify Docker GPU access.
+https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html

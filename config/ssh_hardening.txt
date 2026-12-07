@@ -1,0 +1,6 @@
+# Ubuntu: /etc/ssh/sshd_config.d/00-solenra.conf
+# sudo sshd -t; sudo systemctl reload ssh. Keep existing SSH session; rollback by removing new file.
+PubkeyAuthentication yes
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PermitRootLogin no

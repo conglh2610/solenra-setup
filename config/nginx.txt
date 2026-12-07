@@ -1,0 +1,9 @@
+# /etc/nginx/sites-available/ubuntu-handbook
+# sudo ln -s /etc/nginx/sites-available/ubuntu-handbook /etc/nginx/sites-enabled/ubuntu-handbook; sudo nginx -t && sudo systemctl reload nginx
+server {
+    listen 127.0.0.1:8080;
+    server_name localhost;
+    root /var/www/ubuntu-handbook;
+    index index.html;
+    location / { try_files $uri $uri/ =404; }
+}

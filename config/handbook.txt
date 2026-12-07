@@ -1,0 +1,3 @@
+# Website scope
+# Create source before deploying.
+HTML/CSS/JS; searchable commands; category icons; keyboard shortcuts; copy buttons; recovery warnings; no external runtime dependencies.
